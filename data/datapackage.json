@@ -1,12 +1,12 @@
 {
-  "bytes": 9057,
-  "count_of_rows": 186,
-  "hash": "99c4ce4a218a434de0dc8d2c0a506208",
+  "bytes": 9105,
+  "count_of_rows": 187,
+  "hash": "afee6d93e698e9db4fdbdf56468b32b1",
   "name": "unemployment-rate",
   "profile": "data-package",
   "resources": [
     {
-      "bytes": 9057,
+      "bytes": 9105,
       "dialect": {
         "caseSensitiveHeader": false,
         "delimiter": ",",
@@ -18,7 +18,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "321b490babf82a80e45a1f9ae6a50bbc",
+      "hash": "6fcb4165dea005c34c4bb324ceb93b43",
       "name": "unemployment-rate",
       "path": "data/unemployment-rate.csv",
       "profile": "tabular-data-resource",
