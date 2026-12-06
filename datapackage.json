@@ -1,4 +1,5 @@
 {
+  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
   "name": "london-unemployment",
   "title": "London unemployment rate",
   "description": "Monthly London unemployment totals and unemployment rates.",
