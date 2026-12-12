@@ -1,6 +1,8 @@
 <a className="gh-badge" href="https://datahub.io/core/london-unemployment"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-London unemployment rate - is an dataset scraped from [LondonData](https://data.london.gov.uk/) website.
+About 330,000 Londoners were unemployed in September 2026, 6.4% of the workforce, up from 4.5% before the pandemic. Monthly unemployment totals and rates for London since 2009, from the ONS Labour Force Survey via the London Datastore.
+
+Scraped from the [London Datastore](https://data.london.gov.uk/).
 
 
 ### Data

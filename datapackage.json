@@ -1,8 +1,12 @@
 {
-  "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/actions.yml"},
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/actions.yml"
+  },
   "name": "london-unemployment",
   "title": "London unemployment rate",
-  "description": "Monthly London unemployment totals and unemployment rates.",
+  "description": "About 330,000 Londoners were unemployed in September 2026, 6.4% of the workforce, up from 4.5% before the pandemic. Monthly unemployment totals and rates for London since 2009, from the ONS Labour Force Survey via the London Datastore.",
   "profile": "data-package",
   "licenses": [
     {
@@ -50,5 +54,66 @@
       }
     }
   ],
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "views": [
+    {
+      "name": "unemployment-rate",
+      "title": "London's unemployment rate is back above 6%, up from 4.5% before the pandemic",
+      "description": "Unemployed people as a share of London's workforce (people working or looking for work), monthly.",
+      "resources": [
+        "unemployment-rate"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 340,
+        "mark": {
+          "type": "line",
+          "color": "#111827"
+        },
+        "encoding": {
+          "x": {
+            "field": "date",
+            "type": "temporal",
+            "axis": {
+              "title": null,
+              "format": "%Y",
+              "tickCount": 8,
+              "grid": false
+            }
+          },
+          "y": {
+            "field": "unemployment_rate",
+            "type": "quantitative",
+            "scale": {
+              "zero": true
+            },
+            "axis": {
+              "title": "Unemployment rate (%)"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "date",
+              "type": "temporal",
+              "format": "%b %Y",
+              "title": "Month"
+            },
+            {
+              "field": "unemployment_rate",
+              "type": "quantitative",
+              "format": ".1f",
+              "title": "Unemployment rate (%)"
+            },
+            {
+              "field": "unemployment_real_numbers",
+              "type": "quantitative",
+              "format": ",.0f",
+              "title": "Unemployed people"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
