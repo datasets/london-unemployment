@@ -2,7 +2,7 @@ name: Update london-unemployment data
 
 on:
   schedule:
-    - cron: '0 0 1 * *'
+    - cron: '0 9 1,20 * *'  # the ONS publishes mid-month; the 1st catches a late update
   workflow_dispatch:
 
 permissions:

@@ -6,7 +6,7 @@
   },
   "name": "london-unemployment",
   "title": "London unemployment rate",
-  "description": "About 330,000 Londoners were unemployed in September 2026, 6.4% of the workforce, up from 4.5% before the pandemic. Monthly unemployment totals and rates for London since 2009, from the ONS Labour Force Survey via the London Datastore.",
+  "description": "About 320,000 Londoners were unemployed in the three months to October 2026, 6.2% of the workforce, down from 7.9% in the three months to January but up from 4.5% before the pandemic. Monthly unemployment totals and rates for London since 2009, from the ONS Labour Force Survey via the London Datastore.",
   "profile": "data-package",
   "licenses": [
     {
@@ -58,8 +58,8 @@
   "views": [
     {
       "name": "unemployment-rate",
-      "title": "London's unemployment rate is back above 6%, up from 4.5% before the pandemic",
-      "description": "Unemployed people as a share of London's workforce (people working or looking for work), monthly.",
+      "title": "London's unemployment rate is above 6%, up from 4.5% before the pandemic",
+      "description": "Unemployed people as a share of London's workforce (people working or looking for work), three-month averages, updated monthly.",
       "resources": [
         "unemployment-rate"
       ],
