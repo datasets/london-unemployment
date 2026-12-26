@@ -22,15 +22,6 @@ pip install -r scripts/requirements.txt
 python scripts/london_unemployment.py
 ```
 
-### License
+## Source and licence
 
-Open Government Licence
-
-
-> You are encouraged to use and re-use the Information that is available under this licence freely and flexibly, with only a few conditions.
-Using Information under this licence
->Use of copyright and database right material expressly made available under this licence (the 'Information') indicates your acceptance of the terms and conditions below.
-> The Licensor grants you a worldwide, royalty-free, perpetual, non-exclusive licence to use the Information subject to the conditions below.
-> This licence does not affect your freedom under fair dealing or fair use or any other copyright or database right exceptions and limitations.
-
-You may find further information [here](http://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/)
+The figures are the Office for National Statistics' Labour Force Survey, taken from the London Datastore. The [London Datastore page for the file](https://data.london.gov.uk/dataset/unemployment-rate-region-e5mnw) gives the licence as [Open Government Licence v2](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/), which lets you copy, publish, adapt and use the data, commercially or not, as long as you acknowledge the source.
