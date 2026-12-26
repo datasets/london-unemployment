@@ -8,7 +8,7 @@ import requests
 
 def get_data():
     source_url = "https://data.london.gov.uk/download/unemployment-rate-region/8a29ec0c-9de3-4777-832f-49ef8c2b4d14/unemployment-region.xls"
-    resp = requests.get(source_url, timeout=60, headers={"User-Agent": "Mozilla/5.0"})
+    resp = requests.get(source_url, timeout=60, headers={"User-Agent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)"})
     resp.raise_for_status()
     unemployment = pd.read_excel(io.BytesIO(resp.content), sheet_name=1)
     unemploymentArray = np.array(unemployment)  # getting table
